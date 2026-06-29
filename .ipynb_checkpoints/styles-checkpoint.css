@@ -1,0 +1,65 @@
+/* Fuente general para todo el reporte */
+body {
+    font-family: 'Times New Roman', Times, serif;
+    color: black;
+    line-height: 1.6;
+}
+
+/* Clases reutilizables para tu estructura */
+.titulo-1 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 50px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.titulo-2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.subtitulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    font-size: 17px;
+    font-weight: normal;
+    margin-top: 5px;
+    padding-left: 30px; /* Da la sangría a los subtemas */
+}
+
+.texto {
+    font-size: 16px;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+/* Clases de utilidad para el índice y diseño */
+.puntos-relleno {
+    flex-grow: 1;
+    border-bottom: 1px dotted black;
+    margin: 0 10px 5px 10px;
+}
+
+.contenedor-indice {
+    max-width: 650px;
+    margin: 30px auto 0 auto;
+}
+
+.salto-pagina {
+    page-break-after: always;
+}
+
+
+/* Ajustar el tamaño de los logos en la navbar */
+.navbar-brand img {
+  height: 80px; /* Ajusta según sea necesario */
+  width: auto;
+  margin-right: 10px;
+}

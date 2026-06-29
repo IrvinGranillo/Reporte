@@ -1,0 +1,197 @@
+[
+  {
+    "objectID": "reporte.html",
+    "href": "reporte.html",
+    "title": "\n            Universidad Nacional Autónoma de México\n        ",
+    "section": "",
+    "text": "Facultad de Estudios Superiores Aragón\n        \n    \n\n    \n\n    \n        \n            Reporte de Servicio Social\n        \n    \n\n    \n\n    \n        \n            Ingeniería en computación\n        \n    \n\n    \n        \n            Presenta:\n        \n        \n            Granillo Meneses Irvin Jared"
+  },
+  {
+    "objectID": "quarto.html",
+    "href": "quarto.html",
+    "title": "4  ¿Qué es Quarto?",
+    "section": "",
+    "text": "4.1 ¿Por qué utilizarlo?\nQuarto es un sistema de publicación científica y técnica de código abierto, construido sobre Pandoc. Permite combinar texto explicativo en formato Markdown con código ejecutable (como Python, R o Julia) para generar documentos dinámicos, artículos, libros, sitios web, etc.\nEn este proyecto el uso de Quarto es fundamental para crear la visualización web que estás viendo en este momento. Es el motor que toma nuestras libretas de análisis de datos y las transforma en una página interactiva, estructurada y fácil de navegar como esta de manera sencilla.",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>¿Qué es Quarto?</span>"
+    ]
+  },
+  {
+    "objectID": "quarto.html#qué-es-uv",
+    "href": "quarto.html#qué-es-uv",
+    "title": "Reporte Servicio Social",
+    "section": "",
+    "text": "uv es un gestor de paquetes y proyectos para Python escrito en Rust, desarrollado por la empresa Astral (los creadores de ruff). Está diseñado para ser un reemplazo moderno, integral y extremadamente rápido para herramientas tradicionales como pip, pip-tools, poetry y virtualenv.\nAdemás de instalar paquetes, uv tiene la capacidad de descargar versiones específicas de Python y crear entornos virtuales de forma automática. Esto permite tener un mayor control sobre nuestros proyectos, ya que las versiones de Python y de las dependencias quedan claramente definidas dentro del proyecto, facilitando su reproducción y evitando problemas de compatibilidad."
+  },
+  {
+    "objectID": "quarto.html#por-qué-utilizarlo",
+    "href": "quarto.html#por-qué-utilizarlo",
+    "title": "4  ¿Qué es Quarto?",
+    "section": "",
+    "text": "Integración nativa con Jupyter: Permite renderizar directamente los archivos .ipynb sin necesidad de convertirlos manualmente. Lee las celdas de código, las salidas y las gráficas interactivas, plasmándolas directamente en la web.\nConfiguración centralizada: Todo el comportamiento del sitio (menús de navegación, logotipos, temas visuales claro/oscuro) se controla de forma sencilla desde un único archivo de configuración.\nOrientado a datos: Está diseñado específicamente para soportar bloques de código, visualizaciones complejas y elementos interactivos que son esenciales en la comunicación de reportes técnicos y dashboards.\nMúltiples formatos: A partir de los mismos archivos base, se pueden generar no solo sitios web (HTML), sino también documentos PDF o presentaciones, facilitando la divulgación del proyecto.",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>¿Qué es Quarto?</span>"
+    ]
+  },
+  {
+    "objectID": "quarto.html#flujo-de-trabajo-crear-un-proyecto-con-jupyter-notebook",
+    "href": "quarto.html#flujo-de-trabajo-crear-un-proyecto-con-jupyter-notebook",
+    "title": "Reporte Servicio Social",
+    "section": "Flujo de trabajo: Crear un proyecto con Jupyter Notebook",
+    "text": "Flujo de trabajo: Crear un proyecto con Jupyter Notebook\nA continuación, se detalla el paso a paso en la terminal para inicializar un proyecto, instalar herramientas de análisis de datos junto con Jupyter, y ejecutar tu entorno.\n\n1. Crear el proyecto\nPrimero, inicializamos un nuevo proyecto. Esto creará la estructura base, incluyendo un archivo pyproject.toml que declara las características de tu entorno.\n\n# Inicializar un nuevo proyecto (ej. tablero de datos)\nuv init proyecto_datos\n\n# Entrar al directorio del proyecto\ncd proyecto_datos\n\n\n\n2. Instalar Jupyter y las librerías\nCon el comando uv add, agregamos las librerías a nuestro proyecto. uv creará automáticamente un entorno virtual (.venv) en la misma carpeta y generará un archivo uv.lock.\n\n# Instalar Jupyter y librerías comunes de análisis y visualización\nuv add jupyter pandas plotly seaborn\n\n\n\n3. Ejecutar Jupyter Notebook\nUna de las grandes ventajas de uv es que no necesitas “activar” o “desactivar” manualmente el entorno virtual. Al usar uv run, cualquier comando se ejecuta directamente dentro del contexto aislado de tu proyecto.\n\n# Iniciar Jupyter Notebook utilizando el entorno virtual del proyecto\nuv run jupyter notebook"
+  },
+  {
+    "objectID": "quarto.html#ejemplo-de-uso-de-quarto",
+    "href": "quarto.html#ejemplo-de-uso-de-quarto",
+    "title": "Reporte Servicio Social",
+    "section": "Ejemplo de uso de QUARTO",
+    "text": "Ejemplo de uso de QUARTO\nA continuación, se detalla un ejemplo a paso en la terminal para inicializar un proyecto, instalar herramientas de análisis de datos junto con Jupyter, tal cual como se realizo en este proyecto, considerar que se debe descargar e instalar previamente el programa en cuestion.\n\n1. Crear el proyecto\nPrimero, inicializamos un nuevo proyecto. Esto creará la estructura base, incluyendo un archivo pyproject.toml que declara las características de tu entorno.\n\n# Inicializar un nuevo proyecto (ej. tablero de datos)\nuv init proyecto_datos\n\n# Entrar al directorio del proyecto\ncd proyecto_datos\n\n\n\n2. Instalar Jupyter y las librerías\nCon el comando uv add, agregamos las librerías a nuestro proyecto. uv creará automáticamente un entorno virtual (.venv) en la misma carpeta y generará un archivo uv.lock.\n\n# Instalar Jupyter y librerías comunes de análisis y visualización\nuv add jupyter pandas plotly seaborn\n\n\n\n3. Ejecutar Jupyter Notebook\nUna de las grandes ventajas de uv es que no necesitas “activar” o “desactivar” manualmente el entorno virtual. Al usar uv run, cualquier comando se ejecuta directamente dentro del contexto aislado de tu proyecto.\n\n# Iniciar Jupyter Notebook utilizando el entorno virtual del proyecto\nuv run jupyter lab\n\nUna vez tenemos esto, se nos abrira una ventana en el navegador este es nuestro JupyterLab en el cual trabajaremos"
+  },
+  {
+    "objectID": "uv.html",
+    "href": "uv.html",
+    "title": "3  ¿Qué es uv?",
+    "section": "",
+    "text": "3.1 ¿Por qué utilizarlo?\nuv es un gestor de paquetes y proyectos para Python escrito en Rust, desarrollado por la empresa Astral (los creadores de ruff). Está diseñado para ser un reemplazo moderno, integral y extremadamente rápido para herramientas tradicionales como pip, pip-tools, poetry y virtualenv.\nAdemás de instalar paquetes, uv tiene la capacidad de descargar versiones específicas de Python y crear entornos virtuales de forma automática. Esto permite tener un mayor control sobre nuestros proyectos, ya que las versiones de Python y de las dependencias quedan claramente definidas dentro del proyecto, facilitando su reproducción y evitando problemas de compatibilidad.",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>¿Qué es `uv`?</span>"
+    ]
+  },
+  {
+    "objectID": "uv.html#qué-es-uv",
+    "href": "uv.html#qué-es-uv",
+    "title": "Reporte Servicio Social",
+    "section": "",
+    "text": "uv es un gestor de paquetes y proyectos para Python escrito en Rust, desarrollado por la empresa Astral (los creadores de ruff). Está diseñado para ser un reemplazo moderno, integral y extremadamente rápido para herramientas tradicionales como pip, pip-tools, poetry y virtualenv.\nAdemás de instalar paquetes, uv tiene la capacidad de descargar versiones específicas de Python y crear entornos virtuales de forma automática. Esto permite tener un mayor control sobre nuestros proyectos, ya que las versiones de Python y de las dependencias quedan claramente definidas dentro del proyecto, facilitando su reproducción y evitando problemas de compatibilidad."
+  },
+  {
+    "objectID": "uv.html#por-qué-utilizarlo",
+    "href": "uv.html#por-qué-utilizarlo",
+    "title": "3  ¿Qué es uv?",
+    "section": "",
+    "text": "Velocidad extrema: Al estar construido en Rust, la resolución de dependencias y la instalación de paquetes es órdenes de magnitud más rápida que con el ecosistema tradicional.\nTodo en uno: Elimina la necesidad de combinar múltiples herramientas. uv maneja la versión de Python, crea el entorno virtual (.venv) y gestiona el bloqueo de dependencias (uv.lock) para asegurar la reproducibilidad.\nCompatibilidad directa: Su interfaz de línea de comandos incluye un comando uv pip que funciona como un reemplazo exacto de pip, por lo que puedes adoptarlo sin cambiar tus scripts existentes.\nCaché global inteligente: Evita descargar o compilar el mismo paquete múltiples veces en tu computadora, ahorrando espacio en disco y tiempo valioso.",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>¿Qué es `uv`?</span>"
+    ]
+  },
+  {
+    "objectID": "uv.html#ejemplo-de-uso-de-quarto",
+    "href": "uv.html#ejemplo-de-uso-de-quarto",
+    "title": "3  ¿Qué es uv?",
+    "section": "3.2 Ejemplo de uso de QUARTO",
+    "text": "3.2 Ejemplo de uso de QUARTO\nA continuación, se detalla un ejemplo a paso en la terminal para inicializar un proyecto, instalar herramientas de análisis de datos junto con Jupyter, tal cual como se realizo en este proyecto, considerar que se debe descargar e instalar previamente el programa en cuestion.\n\n3.2.1 1. Crear el proyecto\nPrimero, inicializamos un nuevo proyecto. Esto creará la estructura base, incluyendo un archivo pyproject.toml que declara las características de tu entorno.\n\n# Inicializar un nuevo proyecto (ej. tablero de datos)\nuv init proyecto_datos\n\n# Entrar al directorio del proyecto\ncd proyecto_datos\n\n\n\n3.2.2 2. Instalar Jupyter y las librerías\nCon el comando uv add, agregamos las librerías a nuestro proyecto. uv creará automáticamente un entorno virtual (.venv) en la misma carpeta y generará un archivo uv.lock.\n\n# Instalar Jupyter y librerías comunes de análisis y visualización\nuv add jupyter pandas plotly seaborn\n\n\n\n3.2.3 3. Ejecutar Jupyter Notebook\nUna de las grandes ventajas de uv es que no necesitas “activar” o “desactivar” manualmente el entorno virtual. Al usar uv run, cualquier comando se ejecuta directamente dentro del contexto aislado de tu proyecto.\n\n# Iniciar Jupyter Notebook utilizando el entorno virtual del proyecto\nuv run jupyter lab\n\nUna vez tenemos esto, se nos abrira una ventana en el navegador este es nuestro JupyterLab en el cual trabajaremos\n\n\n⬅️ Retroceder: Inicio\n\n\nSiguiente: Quarto ➡️",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>¿Qué es `uv`?</span>"
+    ]
+  },
+  {
+    "objectID": "Untitled.html",
+    "href": "Untitled.html",
+    "title": "¿Qué es Quarto?",
+    "section": "",
+    "text": "Quarto es un sistema de publicación científica y técnica de código abierto, construido sobre Pandoc. Permite combinar texto explicativo en formato Markdown con código ejecutable (como Python, R o Julia) para generar documentos dinámicos, artículos, libros, sitios web, etc.\nNota importante: Quarto es la tecnología principal que se ha utilizado en este proyecto para crear la visualización web que estás viendo en este momento. Es el motor que toma nuestras libretas de análisis de datos y las transforma en una página interactiva, estructurada y fácil de navegar."
+  },
+  {
+    "objectID": "Untitled.html#por-qué-utilizarlo",
+    "href": "Untitled.html#por-qué-utilizarlo",
+    "title": "¿Qué es Quarto?",
+    "section": "¿Por qué utilizarlo?",
+    "text": "¿Por qué utilizarlo?\n\nIntegración nativa con Jupyter: Permite renderizar directamente los archivos .ipynb sin necesidad de convertirlos manualmente. Lee las celdas de código, las salidas y las gráficas interactivas, plasmándolas directamente en la web.\nConfiguración centralizada: Todo el comportamiento del sitio (menús de navegación, logotipos, temas visuales claro/oscuro) se controla de forma sencilla desde un único archivo de configuración.\nOrientado a datos: Está diseñado específicamente para soportar bloques de código, visualizaciones complejas y elementos interactivos que son esenciales en la comunicación de reportes técnicos y dashboards.\nMúltiples formatos: A partir de los mismos archivos base, se pueden generar no solo sitios web (HTML), sino también documentos PDF o presentaciones, facilitando la divulgación del proyecto."
+  },
+  {
+    "objectID": "Untitled.html#ejemplo-de-uso-de-quarto-en-este-proyecto",
+    "href": "Untitled.html#ejemplo-de-uso-de-quarto-en-este-proyecto",
+    "title": "¿Qué es Quarto?",
+    "section": "Ejemplo de uso de Quarto en este proyecto",
+    "text": "Ejemplo de uso de Quarto en este proyecto\nA continuación, se detalla el flujo de trabajo básico utilizado en este repositorio para configurar y visualizar el sitio web, asumiendo que Quarto ya se encuentra instalado en el sistema.\n\n1. Configuración del proyecto (El archivo YAML)\nEl corazón de un sitio web en Quarto es el archivo _quarto.yml. Este documento actúa como el “mapa” del sitio. Aquí definimos que el proyecto es una página web y configuramos la barra de navegación para que apunte a nuestras libretas de Python.\n```yaml # Fragmento de ejemplo del _quarto.yml utilizado project: type: website output-dir: docs\nwebsite: title: “HackODS” navbar: left: - text: “Inicio” href: index.ipynb - text: “Introducción” href: introduccion.ipynb"
+  },
+  {
+    "objectID": "quarto.html#ejemplo-de-uso-de-quarto-en-este-proyecto",
+    "href": "quarto.html#ejemplo-de-uso-de-quarto-en-este-proyecto",
+    "title": "4  ¿Qué es Quarto?",
+    "section": "4.2 Ejemplo de uso de Quarto en este proyecto",
+    "text": "4.2 Ejemplo de uso de Quarto en este proyecto\nA continuación, se detalla el flujo de trabajo básico utilizado en este repositorio para configurar y visualizar el sitio web, asumiendo que Quarto ya se encuentra instalado en el sistema.\n\n4.2.1 1. Configuración del proyecto (El archivo YAML)\nEl corazón de un sitio web en Quarto es el archivo _quarto.yml. Este documento actúa como el “mapa” del sitio. Aquí definimos que el proyecto es una página web y configuramos la barra de navegación para que apunte a nuestras libretas de Python.\n\n```yaml\n# Fragmento de ejemplo del _quarto.yml utilizado\nproject:\n  type: website\n  output-dir: docs\n\nwebsite:\n  title: \"HackODS\"\n  navbar:\n    left:\n      - text: \"Inicio\"\n        href: index.ipynb\n      - text: \"Introducción\"\n        href: introduccion.ipynb\n```\n\n\n\n4.2.2 2. Creación de contenido\nEl desarrollo principal se realiza escribiendo texto e insertando código. Para este proyecto, el código de análisis y las gráficas viven dentro de libretas de Jupyter (.ipynb), mientras que otras páginas de documentación pueden usar la extensión .qmd (Quarto Markdown).\n\n\n4.2.3 3. Previsualizar el sitio web\nPara ver los cambios en tiempo real mientras programamos o ajustamos el diseño, utilizamos la terminal. Al ejecutar el siguiente comando en la raíz del proyecto, Quarto compila los archivos y levanta un servidor local.\n\n# Renderizar y lanzar la vista previa del sitio web en el navegador\nquarto preview\n\nAl ejecutar esto, se abrirá una pestaña en el navegador con el sitio web funcionando. Una de las grandes ventajas de quarto preview es que detecta automáticamente cuando guardas un cambio en tus libretas de Jupyter o en el archivo YAML, y actualiza la página al instante sin necesidad de recargar manualmente.\n\n\n⬅️ Retroceder: UV\n\n\nSiguiente: Python ➡️",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>¿Qué es Quarto?</span>"
+    ]
+  },
+  {
+    "objectID": "python.html",
+    "href": "python.html",
+    "title": "4  ¿Qué es Python?",
+    "section": "",
+    "text": "Python es un lenguaje de programación de alto nivel, ampliamente reconocido por su sintaxis clara y legible. Gracias a su enorme comunidad y ecosistema de librerías, se ha consolidado como el estándar principal para la ciencia de datos y el análisis de la información.\nEn este proyecto, Python se utilizó como el motor principal para realizar el análisis visual de los datos académicos. Dada su gran versatilidad, nos permitió procesar y estructurar la información de manera eficiente. Además, al estar combinado con el entorno de Quarto, nos brinda la capacidad de transformar estos análisis en visualizaciones web interactivas y dinámicas, haciendo que los resultados sean mucho más interesantes y fáciles de explorar para el usuario.\n\n4.0.1 ¿Por qué se utilizo?\n\nVersatilidad incomparable: Permite manipular bases de datos, realizar cálculos complejos y generar gráficos interactivos desde un mismo entorno de trabajo.\nEcosistema especializado: Cuenta con herramientas líderes en la industria (como Pandas y Plotly, que exploraremos a continuación) diseñadas específicamente para el manejo visual y analítico de la información.\nSinergia perfecta: Al integrarse de forma nativa con Quarto, el código de Python se ejecuta en segundo plano y sus resultados interactivos se plasman directamente en la página web final sin perder funcionalidad.\n\n\n\n⬅️ Retroceder: Quarto\n\n\nSiguiente: Plotly ➡️",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>¿Qué es Python?</span>"
+    ]
+  },
+  {
+    "objectID": "plotly.html",
+    "href": "plotly.html",
+    "title": "5  ¿Qué es Plotly?",
+    "section": "",
+    "text": "5.0.1 ¿Por qué utilizarlo?\nPlotly es una de las bibliotecas de visualización de datos más potentes y modernas para Python. A diferencia de las herramientas tradicionales que generan imágenes estáticas (como archivos PNG o JPG), Plotly está diseñado desde su núcleo para la web, basándose en la librería de JavaScript plotly.js.\nEn el contexto de este reporte académico, Plotly es la pieza clave que da vida a la información. En lugar de presentar tablas planas o gráficos inamovibles, esta herramienta permite que los resultados del análisis sean explorables y dinámicos para el lector.",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>¿Qué es Plotly?</span>"
+    ]
+  },
+  {
+    "objectID": "plotly.html#ejemplo-gráfico-de-barras-interactivo",
+    "href": "plotly.html#ejemplo-gráfico-de-barras-interactivo",
+    "title": "5  ¿Qué es Plotly?",
+    "section": "5.1 Ejemplo: Gráfico de Barras Interactivo",
+    "text": "5.1 Ejemplo: Gráfico de Barras Interactivo\nPara ilustrar cómo funciona, a continuación generamos un conjunto de datos ficticios utilizando la librería numpy (para crear números aleatorios) y lo visualizamos con un gráfico de barras.\nSi estás viendo la versión web de este proyecto, te invitamos a interactuar con la gráfica: pasa el cursor sobre las barras, utiliza las herramientas de la esquina superior derecha o haz clic en la leyenda para ocultar categorías.\n\nimport plotly.express as px\nimport pandas as pd\nimport numpy as np\n\n# 1. Generar datos aleatorios controlados\nnp.random.seed(42) # Para que los resultados sean reproducibles\ncategorias = ['Semestre 1', 'Semestre 2', 'Semestre 3', 'Semestre 4', 'Semestre 5']\nvalores = np.random.randint(50, 150, size=len(categorias))\n\n# 2. Estructurar los datos en un DataFrame de Pandas\ndf_ejemplo = pd.DataFrame({\n    'Periodo Académico': categorias,\n    'Estudiantes Evaluados': valores\n})\n\n# 3. Crear el gráfico interactivo de barras\nfig = px.bar(\n    df_ejemplo, \n    x='Periodo Académico', \n    y='Estudiantes Evaluados',\n    color='Periodo Académico',\n    title='Rendimiento Ficticio por Semestre (Datos Aleatorios)',\n    template='plotly_white', # Tema visual limpio\n    text='Estudiantes Evaluados' # Mostrar el valor sobre la barra\n)\n\n# Ajustar la posición del texto para mejor legibilidad\nfig.update_traces(textposition='outside')\n\n# Mostrar la figura (Quarto lo renderizará como un elemento web interactivo)\nfig.show()",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>¿Qué es Plotly?</span>"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Reporte Servicio Social",
+    "section": "",
+    "text": "Rendimiento de Alumnos por EvaluaciónRendimiento General de los AlumnosRendimiento de Alumnos por EvaluaciónRendimiento de Alumnos por Evaluación\n\n\nEsta es una gráfica de líneas paralelas que muestra el rendimiento de los alumnos en distintas evaluaciones. Cada línea representa el desempeño de un estudiante a lo largo de varios temas, y los colores indican el nivel de calificación:\n🟩 Bueno — desempeño alto\n🟧 Regular — desempeño medio\n🟥 Malo — desempeño bajo\n\n\n                                                \n\n\n\n\nEsta es una gráfica de barras horizontales que muestra el rendimiento individual de los alumnos.\nCada barra representa el promedio o desempeño de un estudiante, ordenado de mayor a menor.\n\nLas barras verdes indican un rendimiento bueno, con calificaciones altas y consistentes.\n\nLas barras naranjas representan un rendimiento regular, con resultados más bajos en comparación con el grupo superior.\n\nEl gráfico permite identificar fácilmente a los alumnos con mejor desempeño y aquellos que podrían requerir apoyo adicional para mejorar sus resultados.\n\n\n                                                \n\n\n\n\nEsta es una gráfica de líneas que muestra el rendimiento de los alumnos en distintas evaluaciones. Cada línea representa a un estudiante y su calificación sobre una escala de 0 a 10.\nEl gráfico incluye una leyenda interactiva que permite filtrar qué alumnos visualizar**, facilitando el análisis individual o grupal del desempeño. De esta forma, se puede observar y comparar cómo varía la calificación de cada alumno en las diferentes evaluaciones.\n\n\n                                                \n\n\n\n\nEsta es una gráfica polar que muestra el rendimiento de los alumnos en distintas evaluaciones. Cada línea representa a un estudiante y su calificación sobre una escala de 0 a 10.\nEl gráfico incluye una leyenda interactiva que permite filtrar qué alumnos visualizar, facilitando el análisis individual o grupal del desempeño.\nDe esta forma, se puede observar y comparar cómo varía la calificación de cada alumno en las diferentes evaluaciones.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Dashboard de Rendimiento Académico</span>"
+    ]
+  },
+  {
+    "objectID": "datos.html",
+    "href": "datos.html",
+    "title": "2  Origen de los Datos",
+    "section": "",
+    "text": "2.1 Preprocesamiento y Limpieza de la Información\nPara este análisis, se utilizaron los registros de calificaciones provenientes del curso MACTI: Herramientas Computacionales Avanzadas. Este conjunto de datos fue amablemente proporcionado por el Dr. Luis Miguel De la Cruz Salas, quien me estuvo apoyando y asesorando para la realización de este proyecto.\nLa información original fue recopilada mediante descargas de archivos en formato .csv, correspondientes a 8 evaluaciones distintas realizadas durante el curso (tales como Series de Taylor, Regresión Lineal, Problemas de Valor Inicial, entre otros).\nPara transformar estos archivos crudos en un conjunto de datos consolidado y listo para ser graficado con Plotly, se implementó un proceso de limpieza utilizando Pandas. A continuación, se detallan las transformaciones lógicas aplicadas:",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Origen de los Datos</span>"
+    ]
+  },
+  {
+    "objectID": "datos.html#preprocesamiento-y-limpieza-de-la-información",
+    "href": "datos.html#preprocesamiento-y-limpieza-de-la-información",
+    "title": "2  Origen de los Datos",
+    "section": "",
+    "text": "Estandarización de texto: Todos los nombres y apellidos se convirtieron a letras mayúsculas. Esto garantizó la consistencia de los datos y evitó que el sistema tratara a un mismo alumno como dos personas distintas por errores de tipografía.\nCorrección de formatos: La columna de calificaciones fue forzada a un formato estrictamente numérico, manejando cualquier inconsistencia o texto accidental en las celdas.\nGestión de múltiples intentos: Para mantener la rigurosidad académica en el análisis, se estableció que, si un alumno registraba múltiples intentos en una misma evaluación, la calificación más baja debía registrarse como la entrada oficial. Esto se logró agrupando el historial de cada estudiante y extrayendo su puntaje mínimo por prueba.\nConsolidación de registros: Los 8 archivos .csv independientes se unieron en un único registro maestro (utilizando el nombre completo como llave). En los casos donde un estudiante no presentó alguna evaluación, el valor vacío se reemplazó automáticamente con una calificación de 0.\nCálculos finales: Se unificaron las columnas de nombre y apellido en una sola variable (“Nombre Completo”) y se calculó una nueva columna con el Promedio general de cada estudiante tomando en cuenta todos los exámenes.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Origen de los Datos</span>"
+    ]
+  },
+  {
+    "objectID": "datos.html#clasificación-del-rendimiento",
+    "href": "datos.html#clasificación-del-rendimiento",
+    "title": "2  Origen de los Datos",
+    "section": "2.2 Clasificación del Rendimiento",
+    "text": "2.2 Clasificación del Rendimiento\nUna vez estructurada la tabla principal, se estableció un semáforo visual para categorizar el desempeño de los estudiantes de manera rápida en las gráficas interactivas. Para ello, se definió la siguiente función en Python:",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Origen de los Datos</span>"
+    ]
+  }
+]

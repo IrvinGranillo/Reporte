@@ -1,0 +1,35 @@
+project:
+  type: book
+  output-dir: docs
+
+lang: es
+
+book:
+  title: "Reporte Servicio Social"
+  subtitle: "Ingeniería en Computación - UNAM"
+  author: "Irvin Jared Granillo Meneses "
+  sidebar:
+    logo: img/unam.png
+  
+
+  repo-actions: [edit, issue]
+
+  
+  chapters:
+    - index.ipynb
+    - datos.ipynb
+    - part: "Tecnologías"
+      chapters:
+        - uv.ipynb
+        - quarto.ipynb
+        - python.ipynb
+        - plotly.ipynb
+
+format:
+  html:
+    theme:
+      light: litera
+      dark: cyborg
+    css: styles.css
+    toc: true
+    toc-title: "En esta página"

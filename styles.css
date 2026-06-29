@@ -1,0 +1,9 @@
+
+
+
+/* Ajustar el tamaño de los logos en la navbar */
+.navbar-brand img {
+  height: 80px; /* Ajusta según sea necesario */
+  width: auto;
+  margin-right: 10px;
+}
