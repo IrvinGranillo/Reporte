@@ -25,5 +25,17 @@
   },
   "datos.ipynb": {
     "datos.html": "a51e9db7"
+  },
+  "dashbords.ipynb": {
+    "dashbords.html": "f89d70bf"
+  },
+  "pandas.ipynb": {
+    "pandas.html": "2e265502"
+  },
+  "numpy.ipynb": {
+    "numpy.html": "df4bf91e"
+  },
+  "github.ipynb": {
+    "github.html": "e42f5bf5"
   }
 }

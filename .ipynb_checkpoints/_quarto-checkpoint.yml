@@ -17,6 +17,7 @@ book:
   
   chapters:
     - index.ipynb
+    - dashbords.ipynb
     - datos.ipynb
     - part: "Tecnologías"
       chapters:
@@ -24,6 +25,9 @@ book:
         - quarto.ipynb
         - python.ipynb
         - plotly.ipynb
+        - pandas.ipynb
+        - numpy.ipynb
+        - github.ipynb
 
 format:
   html:

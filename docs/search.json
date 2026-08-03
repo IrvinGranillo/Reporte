@@ -9,12 +9,12 @@
   {
     "objectID": "quarto.html",
     "href": "quarto.html",
-    "title": "4  ¿Qué es Quarto?",
+    "title": "5  ¿Qué es Quarto?",
     "section": "",
-    "text": "4.1 ¿Por qué utilizarlo?\nQuarto es un sistema de publicación científica y técnica de código abierto, construido sobre Pandoc. Permite combinar texto explicativo en formato Markdown con código ejecutable (como Python, R o Julia) para generar documentos dinámicos, artículos, libros, sitios web, etc.\nEn este proyecto el uso de Quarto es fundamental para crear la visualización web que estás viendo en este momento. Es el motor que toma nuestras libretas de análisis de datos y las transforma en una página interactiva, estructurada y fácil de navegar como esta de manera sencilla.",
+    "text": "5.1 ¿Por qué utilizarlo?\nQuarto es un sistema de publicación científica y técnica de código abierto, construido sobre Pandoc. Permite combinar texto explicativo en formato Markdown con código ejecutable (como Python, R o Julia) para generar documentos dinámicos, artículos, libros, sitios web, etc.\nEn este proyecto el uso de Quarto es fundamental para crear la visualización web que estás viendo en este momento. Es el motor que toma nuestras libretas de análisis de datos y las transforma en una página interactiva, estructurada y fácil de navegar como esta de manera sencilla.",
     "crumbs": [
       "Tecnologías",
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>¿Qué es Quarto?</span>"
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>¿Qué es Quarto?</span>"
     ]
   },
   {
@@ -27,12 +27,12 @@
   {
     "objectID": "quarto.html#por-qué-utilizarlo",
     "href": "quarto.html#por-qué-utilizarlo",
-    "title": "4  ¿Qué es Quarto?",
+    "title": "5  ¿Qué es Quarto?",
     "section": "",
     "text": "Integración nativa con Jupyter: Permite renderizar directamente los archivos .ipynb sin necesidad de convertirlos manualmente. Lee las celdas de código, las salidas y las gráficas interactivas, plasmándolas directamente en la web.\nConfiguración centralizada: Todo el comportamiento del sitio (menús de navegación, logotipos, temas visuales claro/oscuro) se controla de forma sencilla desde un único archivo de configuración.\nOrientado a datos: Está diseñado específicamente para soportar bloques de código, visualizaciones complejas y elementos interactivos que son esenciales en la comunicación de reportes técnicos y dashboards.\nMúltiples formatos: A partir de los mismos archivos base, se pueden generar no solo sitios web (HTML), sino también documentos PDF o presentaciones, facilitando la divulgación del proyecto.",
     "crumbs": [
       "Tecnologías",
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>¿Qué es Quarto?</span>"
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>¿Qué es Quarto?</span>"
     ]
   },
   {
@@ -52,12 +52,12 @@
   {
     "objectID": "uv.html",
     "href": "uv.html",
-    "title": "3  ¿Qué es uv?",
+    "title": "4  ¿Qué es uv?",
     "section": "",
-    "text": "3.1 ¿Por qué utilizarlo?\nuv es un gestor de paquetes y proyectos para Python escrito en Rust, desarrollado por la empresa Astral (los creadores de ruff). Está diseñado para ser un reemplazo moderno, integral y extremadamente rápido para herramientas tradicionales como pip, pip-tools, poetry y virtualenv.\nAdemás de instalar paquetes, uv tiene la capacidad de descargar versiones específicas de Python y crear entornos virtuales de forma automática. Esto permite tener un mayor control sobre nuestros proyectos, ya que las versiones de Python y de las dependencias quedan claramente definidas dentro del proyecto, facilitando su reproducción y evitando problemas de compatibilidad.",
+    "text": "4.1 ¿Por qué utilizarlo?\nuv es un gestor de paquetes y proyectos para Python escrito en Rust, desarrollado por la empresa Astral (los creadores de ruff). Está diseñado para ser un reemplazo moderno, integral y extremadamente rápido para herramientas tradicionales como pip, pip-tools, poetry y virtualenv.\nAdemás de instalar paquetes, uv tiene la capacidad de descargar versiones específicas de Python y crear entornos virtuales de forma automática. Esto permite tener un mayor control sobre nuestros proyectos, ya que las versiones de Python y de las dependencias quedan claramente definidas dentro del proyecto, facilitando su reproducción y evitando problemas de compatibilidad.",
     "crumbs": [
       "Tecnologías",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>¿Qué es `uv`?</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>¿Qué es `uv`?</span>"
     ]
   },
   {
@@ -70,23 +70,23 @@
   {
     "objectID": "uv.html#por-qué-utilizarlo",
     "href": "uv.html#por-qué-utilizarlo",
-    "title": "3  ¿Qué es uv?",
+    "title": "4  ¿Qué es uv?",
     "section": "",
     "text": "Velocidad extrema: Al estar construido en Rust, la resolución de dependencias y la instalación de paquetes es órdenes de magnitud más rápida que con el ecosistema tradicional.\nTodo en uno: Elimina la necesidad de combinar múltiples herramientas. uv maneja la versión de Python, crea el entorno virtual (.venv) y gestiona el bloqueo de dependencias (uv.lock) para asegurar la reproducibilidad.\nCompatibilidad directa: Su interfaz de línea de comandos incluye un comando uv pip que funciona como un reemplazo exacto de pip, por lo que puedes adoptarlo sin cambiar tus scripts existentes.\nCaché global inteligente: Evita descargar o compilar el mismo paquete múltiples veces en tu computadora, ahorrando espacio en disco y tiempo valioso.",
     "crumbs": [
       "Tecnologías",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>¿Qué es `uv`?</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>¿Qué es `uv`?</span>"
     ]
   },
   {
     "objectID": "uv.html#ejemplo-de-uso-de-quarto",
     "href": "uv.html#ejemplo-de-uso-de-quarto",
-    "title": "3  ¿Qué es uv?",
-    "section": "3.2 Ejemplo de uso de QUARTO",
-    "text": "3.2 Ejemplo de uso de QUARTO\nA continuación, se detalla un ejemplo a paso en la terminal para inicializar un proyecto, instalar herramientas de análisis de datos junto con Jupyter, tal cual como se realizo en este proyecto, considerar que se debe descargar e instalar previamente el programa en cuestion.\n\n3.2.1 1. Crear el proyecto\nPrimero, inicializamos un nuevo proyecto. Esto creará la estructura base, incluyendo un archivo pyproject.toml que declara las características de tu entorno.\n\n# Inicializar un nuevo proyecto (ej. tablero de datos)\nuv init proyecto_datos\n\n# Entrar al directorio del proyecto\ncd proyecto_datos\n\n\n\n3.2.2 2. Instalar Jupyter y las librerías\nCon el comando uv add, agregamos las librerías a nuestro proyecto. uv creará automáticamente un entorno virtual (.venv) en la misma carpeta y generará un archivo uv.lock.\n\n# Instalar Jupyter y librerías comunes de análisis y visualización\nuv add jupyter pandas plotly seaborn\n\n\n\n3.2.3 3. Ejecutar Jupyter Notebook\nUna de las grandes ventajas de uv es que no necesitas “activar” o “desactivar” manualmente el entorno virtual. Al usar uv run, cualquier comando se ejecuta directamente dentro del contexto aislado de tu proyecto.\n\n# Iniciar Jupyter Notebook utilizando el entorno virtual del proyecto\nuv run jupyter lab\n\nUna vez tenemos esto, se nos abrira una ventana en el navegador este es nuestro JupyterLab en el cual trabajaremos\n\n\n⬅️ Retroceder: Inicio\n\n\nSiguiente: Quarto ➡️",
+    "title": "4  ¿Qué es uv?",
+    "section": "4.2 Ejemplo de uso de QUARTO",
+    "text": "4.2 Ejemplo de uso de QUARTO\nA continuación, se detalla un ejemplo a paso en la terminal para inicializar un proyecto, instalar herramientas de análisis de datos junto con Jupyter, tal cual como se realizo en este proyecto, considerar que se debe descargar e instalar previamente el programa en cuestion.\n\n4.2.1 1. Crear el proyecto\nPrimero, inicializamos un nuevo proyecto. Esto creará la estructura base, incluyendo un archivo pyproject.toml que declara las características de tu entorno.\n\n# Inicializar un nuevo proyecto (ej. tablero de datos)\nuv init proyecto_datos\n\n# Entrar al directorio del proyecto\ncd proyecto_datos\n\n\n\n4.2.2 2. Instalar Jupyter y las librerías\nCon el comando uv add, agregamos las librerías a nuestro proyecto. uv creará automáticamente un entorno virtual (.venv) en la misma carpeta y generará un archivo uv.lock.\n\n# Instalar Jupyter y librerías comunes de análisis y visualización\nuv add jupyter pandas plotly seaborn\n\n\n\n4.2.3 3. Ejecutar Jupyter Notebook\nUna de las grandes ventajas de uv es que no necesitas “activar” o “desactivar” manualmente el entorno virtual. Al usar uv run, cualquier comando se ejecuta directamente dentro del contexto aislado de tu proyecto.\n\n# Iniciar Jupyter Notebook utilizando el entorno virtual del proyecto\nuv run jupyter lab\n\nUna vez tenemos esto, se nos abrira una ventana en el navegador este es nuestro JupyterLab en el cual trabajaremos",
     "crumbs": [
       "Tecnologías",
-      "<span class='chapter-number'>3</span>  <span class='chapter-title'>¿Qué es `uv`?</span>"
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>¿Qué es `uv`?</span>"
     ]
   },
   {
@@ -113,45 +113,45 @@
   {
     "objectID": "quarto.html#ejemplo-de-uso-de-quarto-en-este-proyecto",
     "href": "quarto.html#ejemplo-de-uso-de-quarto-en-este-proyecto",
-    "title": "4  ¿Qué es Quarto?",
-    "section": "4.2 Ejemplo de uso de Quarto en este proyecto",
-    "text": "4.2 Ejemplo de uso de Quarto en este proyecto\nA continuación, se detalla el flujo de trabajo básico utilizado en este repositorio para configurar y visualizar el sitio web, asumiendo que Quarto ya se encuentra instalado en el sistema.\n\n4.2.1 1. Configuración del proyecto (El archivo YAML)\nEl corazón de un sitio web en Quarto es el archivo _quarto.yml. Este documento actúa como el “mapa” del sitio. Aquí definimos que el proyecto es una página web y configuramos la barra de navegación para que apunte a nuestras libretas de Python.\n\n```yaml\n# Fragmento de ejemplo del _quarto.yml utilizado\nproject:\n  type: website\n  output-dir: docs\n\nwebsite:\n  title: \"HackODS\"\n  navbar:\n    left:\n      - text: \"Inicio\"\n        href: index.ipynb\n      - text: \"Introducción\"\n        href: introduccion.ipynb\n```\n\n\n\n4.2.2 2. Creación de contenido\nEl desarrollo principal se realiza escribiendo texto e insertando código. Para este proyecto, el código de análisis y las gráficas viven dentro de libretas de Jupyter (.ipynb), mientras que otras páginas de documentación pueden usar la extensión .qmd (Quarto Markdown).\n\n\n4.2.3 3. Previsualizar el sitio web\nPara ver los cambios en tiempo real mientras programamos o ajustamos el diseño, utilizamos la terminal. Al ejecutar el siguiente comando en la raíz del proyecto, Quarto compila los archivos y levanta un servidor local.\n\n# Renderizar y lanzar la vista previa del sitio web en el navegador\nquarto preview\n\nAl ejecutar esto, se abrirá una pestaña en el navegador con el sitio web funcionando. Una de las grandes ventajas de quarto preview es que detecta automáticamente cuando guardas un cambio en tus libretas de Jupyter o en el archivo YAML, y actualiza la página al instante sin necesidad de recargar manualmente.\n\n\n⬅️ Retroceder: UV\n\n\nSiguiente: Python ➡️",
+    "title": "5  ¿Qué es Quarto?",
+    "section": "5.2 Ejemplo de uso de Quarto en este proyecto",
+    "text": "5.2 Ejemplo de uso de Quarto en este proyecto\nA continuación, se detalla el flujo de trabajo básico utilizado en este repositorio para configurar y visualizar el sitio web, asumiendo que Quarto ya se encuentra instalado en el sistema.\n\n5.2.1 1. Configuración del proyecto (El archivo YAML)\nEl corazón de un sitio web en Quarto es el archivo _quarto.yml. Este documento actúa como el “mapa” del sitio. Aquí definimos que el proyecto es una página web y configuramos la barra de navegación para que apunte a nuestras libretas de Python.\n\n```yaml\n# Fragmento de ejemplo del _quarto.yml utilizado\nproject:\n  type: website\n  output-dir: docs\n\nwebsite:\n  title: \"HackODS\"\n  navbar:\n    left:\n      - text: \"Inicio\"\n        href: index.ipynb\n      - text: \"Introducción\"\n        href: introduccion.ipynb\n```\n\n\n\n5.2.2 2. Creación de contenido\nEl desarrollo principal se realiza escribiendo texto e insertando código. Para este proyecto, el código de análisis y las gráficas viven dentro de libretas de Jupyter (.ipynb), mientras que otras páginas de documentación pueden usar la extensión .qmd (Quarto Markdown).\n\n\n5.2.3 3. Previsualizar el sitio web\nPara ver los cambios en tiempo real mientras programamos o ajustamos el diseño, utilizamos la terminal. Al ejecutar el siguiente comando en la raíz del proyecto, Quarto compila los archivos y levanta un servidor local.\n\n# Renderizar y lanzar la vista previa del sitio web en el navegador\nquarto preview\n\nAl ejecutar esto, se abrirá una pestaña en el navegador con el sitio web funcionando. Una de las grandes ventajas de quarto preview es que detecta automáticamente cuando guardas un cambio en tus libretas de Jupyter o en el archivo YAML, y actualiza la página al instante sin necesidad de recargar manualmente.",
     "crumbs": [
       "Tecnologías",
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>¿Qué es Quarto?</span>"
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>¿Qué es Quarto?</span>"
     ]
   },
   {
     "objectID": "python.html",
     "href": "python.html",
-    "title": "4  ¿Qué es Python?",
+    "title": "6  ¿Qué es Python?",
     "section": "",
-    "text": "Python es un lenguaje de programación de alto nivel, ampliamente reconocido por su sintaxis clara y legible. Gracias a su enorme comunidad y ecosistema de librerías, se ha consolidado como el estándar principal para la ciencia de datos y el análisis de la información.\nEn este proyecto, Python se utilizó como el motor principal para realizar el análisis visual de los datos académicos. Dada su gran versatilidad, nos permitió procesar y estructurar la información de manera eficiente. Además, al estar combinado con el entorno de Quarto, nos brinda la capacidad de transformar estos análisis en visualizaciones web interactivas y dinámicas, haciendo que los resultados sean mucho más interesantes y fáciles de explorar para el usuario.\n\n4.0.1 ¿Por qué se utilizo?\n\nVersatilidad incomparable: Permite manipular bases de datos, realizar cálculos complejos y generar gráficos interactivos desde un mismo entorno de trabajo.\nEcosistema especializado: Cuenta con herramientas líderes en la industria (como Pandas y Plotly, que exploraremos a continuación) diseñadas específicamente para el manejo visual y analítico de la información.\nSinergia perfecta: Al integrarse de forma nativa con Quarto, el código de Python se ejecuta en segundo plano y sus resultados interactivos se plasman directamente en la página web final sin perder funcionalidad.\n\n\n\n⬅️ Retroceder: Quarto\n\n\nSiguiente: Plotly ➡️",
+    "text": "Concebido a finales de la década de 1980 por el programador holandés Guido van Rossum, Python nació bajo una filosofía muy clara: el código debe ser tan fácil de leer como el lenguaje humano. Hoy en día, es un lenguaje de programación de alto nivel que se ha consolidado como el estándar indiscutible para la ciencia de datos, la inteligencia artificial y el análisis de la información.\nSin embargo, lo que realmente hace especial a Python no es solo su sintaxis limpia, sino su corazón Open Source (código abierto). Python no pertenece a una corporación cerrada; es el resultado del esfuerzo apasionado y colaborativo de miles de voluntarios, científicos y desarrolladores alrededor del mundo. Esta filosofía libre democratiza el conocimiento, permitiendo que cualquier estudiante, investigador o curioso tenga acceso a herramientas analíticas de primer nivel sin barreras de costo. Es un lenguaje hecho por la comunidad y para la comunidad.\nEn el contexto de este proyecto, Python se utilizó como el motor lógico principal para realizar el análisis visual de los datos académicos. Dada su inmensa versatilidad, nos permitió procesar, limpiar y estructurar la información de manera eficiente. Además, al estar combinado con el entorno de Quarto, nos brindó la capacidad de transformar estos análisis en visualizaciones web interactivas y dinámicas, haciendo que los resultados pasen de ser simples números en una tabla a experiencias explorables y atractivas para el usuario.\n\n6.0.1 ¿Por qué se utilizó?\n\nFilosofía libre y respaldo global: Al ser Open Source, garantiza que el código escrito hoy seguirá siendo accesible e interpretable en el futuro, respaldado por una de las comunidades de desarrolladores más grandes, solidarias y activas del mundo.\nVersatilidad incomparable: Permite manipular bases de datos, realizar cálculos complejos, automatizar tareas y generar gráficos interactivos, todo desde un mismo entorno de trabajo unificado.\nEcosistema especializado: Cuenta con herramientas líderes en la industria tecnológica (como Pandas y Plotly, que exploraremos a continuación) diseñadas específicamente para el manejo visual, estadístico y analítico de la información.\nSinergia perfecta: Al integrarse de forma nativa con Quarto, el código de Python se ejecuta en segundo plano y sus resultados interactivos se plasman directamente en la página web final sin perder ni un ápice de su funcionalidad.",
     "crumbs": [
       "Tecnologías",
-      "<span class='chapter-number'>4</span>  <span class='chapter-title'>¿Qué es Python?</span>"
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>¿Qué es Python?</span>"
     ]
   },
   {
     "objectID": "plotly.html",
     "href": "plotly.html",
-    "title": "5  ¿Qué es Plotly?",
+    "title": "7  ¿Qué es Plotly?",
     "section": "",
-    "text": "5.0.1 ¿Por qué utilizarlo?\nPlotly es una de las bibliotecas de visualización de datos más potentes y modernas para Python. A diferencia de las herramientas tradicionales que generan imágenes estáticas (como archivos PNG o JPG), Plotly está diseñado desde su núcleo para la web, basándose en la librería de JavaScript plotly.js.\nEn el contexto de este reporte académico, Plotly es la pieza clave que da vida a la información. En lugar de presentar tablas planas o gráficos inamovibles, esta herramienta permite que los resultados del análisis sean explorables y dinámicos para el lector.",
+    "text": "7.0.1 ¿Por qué utilizarlo?\nPlotly es una de las bibliotecas de visualización de datos más potentes y modernas para Python. A diferencia de las herramientas tradicionales que generan imágenes estáticas (como archivos PNG o JPG), Plotly está diseñado desde su núcleo para la web, basándose en la librería de JavaScript plotly.js.\nEn el contexto de este reporte académico, Plotly es la pieza clave que da vida a la información. En lugar de presentar tablas planas o gráficos inamovibles, esta herramienta permite que los resultados del análisis sean explorables y dinámicos para el lector.",
     "crumbs": [
       "Tecnologías",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>¿Qué es Plotly?</span>"
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>¿Qué es Plotly?</span>"
     ]
   },
   {
     "objectID": "plotly.html#ejemplo-gráfico-de-barras-interactivo",
     "href": "plotly.html#ejemplo-gráfico-de-barras-interactivo",
-    "title": "5  ¿Qué es Plotly?",
-    "section": "5.1 Ejemplo: Gráfico de Barras Interactivo",
-    "text": "5.1 Ejemplo: Gráfico de Barras Interactivo\nPara ilustrar cómo funciona, a continuación generamos un conjunto de datos ficticios utilizando la librería numpy (para crear números aleatorios) y lo visualizamos con un gráfico de barras.\nSi estás viendo la versión web de este proyecto, te invitamos a interactuar con la gráfica: pasa el cursor sobre las barras, utiliza las herramientas de la esquina superior derecha o haz clic en la leyenda para ocultar categorías.\n\nimport plotly.express as px\nimport pandas as pd\nimport numpy as np\n\n# 1. Generar datos aleatorios controlados\nnp.random.seed(42) # Para que los resultados sean reproducibles\ncategorias = ['Semestre 1', 'Semestre 2', 'Semestre 3', 'Semestre 4', 'Semestre 5']\nvalores = np.random.randint(50, 150, size=len(categorias))\n\n# 2. Estructurar los datos en un DataFrame de Pandas\ndf_ejemplo = pd.DataFrame({\n    'Periodo Académico': categorias,\n    'Estudiantes Evaluados': valores\n})\n\n# 3. Crear el gráfico interactivo de barras\nfig = px.bar(\n    df_ejemplo, \n    x='Periodo Académico', \n    y='Estudiantes Evaluados',\n    color='Periodo Académico',\n    title='Rendimiento Ficticio por Semestre (Datos Aleatorios)',\n    template='plotly_white', # Tema visual limpio\n    text='Estudiantes Evaluados' # Mostrar el valor sobre la barra\n)\n\n# Ajustar la posición del texto para mejor legibilidad\nfig.update_traces(textposition='outside')\n\n# Mostrar la figura (Quarto lo renderizará como un elemento web interactivo)\nfig.show()",
+    "title": "7  ¿Qué es Plotly?",
+    "section": "7.1 Ejemplo: Gráfico de Barras Interactivo",
+    "text": "7.1 Ejemplo: Gráfico de Barras Interactivo\nPara ilustrar cómo funciona, a continuación generamos un conjunto de datos ficticios utilizando la librería numpy (para crear números aleatorios) y lo visualizamos con un gráfico de barras.\nSi estás viendo la versión web de este proyecto, te invitamos a interactuar con la gráfica: pasa el cursor sobre las barras, utiliza las herramientas de la esquina superior derecha o haz clic en la leyenda para ocultar categorías.\n\nimport plotly.express as px\nimport pandas as pd\nimport numpy as np\n\n# 1. Generar datos aleatorios controlados\nnp.random.seed(42) # Para que los resultados sean reproducibles\ncategorias = ['Semestre 1', 'Semestre 2', 'Semestre 3', 'Semestre 4', 'Semestre 5']\nvalores = np.random.randint(50, 150, size=len(categorias))\n\n# 2. Estructurar los datos en un DataFrame de Pandas\ndf_ejemplo = pd.DataFrame({\n    'Periodo Académico': categorias,\n    'Estudiantes Evaluados': valores\n})\n\n# 3. Crear el gráfico interactivo de barras\nfig = px.bar(\n    df_ejemplo, \n    x='Periodo Académico', \n    y='Estudiantes Evaluados',\n    color='Periodo Académico',\n    title='Rendimiento Ficticio por Semestre (Datos Aleatorios)',\n    template='plotly_white', # Tema visual limpio\n    text='Estudiantes Evaluados' # Mostrar el valor sobre la barra\n)\n\n# Ajustar la posición del texto para mejor legibilidad\nfig.update_traces(textposition='outside')\n\n# Mostrar la figura (Quarto lo renderizará como un elemento web interactivo)\nfig.show()",
     "crumbs": [
       "Tecnologías",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>¿Qué es Plotly?</span>"
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>¿Qué es Plotly?</span>"
     ]
   },
   {
@@ -159,39 +159,147 @@
     "href": "index.html",
     "title": "Reporte Servicio Social",
     "section": "",
-    "text": "Rendimiento de Alumnos por EvaluaciónRendimiento General de los AlumnosRendimiento de Alumnos por EvaluaciónRendimiento de Alumnos por Evaluación\n\n\nEsta es una gráfica de líneas paralelas que muestra el rendimiento de los alumnos en distintas evaluaciones. Cada línea representa el desempeño de un estudiante a lo largo de varios temas, y los colores indican el nivel de calificación:\n🟩 Bueno — desempeño alto\n🟧 Regular — desempeño medio\n🟥 Malo — desempeño bajo\n\n\n                                                \n\n\n\n\nEsta es una gráfica de barras horizontales que muestra el rendimiento individual de los alumnos.\nCada barra representa el promedio o desempeño de un estudiante, ordenado de mayor a menor.\n\nLas barras verdes indican un rendimiento bueno, con calificaciones altas y consistentes.\n\nLas barras naranjas representan un rendimiento regular, con resultados más bajos en comparación con el grupo superior.\n\nEl gráfico permite identificar fácilmente a los alumnos con mejor desempeño y aquellos que podrían requerir apoyo adicional para mejorar sus resultados.\n\n\n                                                \n\n\n\n\nEsta es una gráfica de líneas que muestra el rendimiento de los alumnos en distintas evaluaciones. Cada línea representa a un estudiante y su calificación sobre una escala de 0 a 10.\nEl gráfico incluye una leyenda interactiva que permite filtrar qué alumnos visualizar**, facilitando el análisis individual o grupal del desempeño. De esta forma, se puede observar y comparar cómo varía la calificación de cada alumno en las diferentes evaluaciones.\n\n\n                                                \n\n\n\n\nEsta es una gráfica polar que muestra el rendimiento de los alumnos en distintas evaluaciones. Cada línea representa a un estudiante y su calificación sobre una escala de 0 a 10.\nEl gráfico incluye una leyenda interactiva que permite filtrar qué alumnos visualizar, facilitando el análisis individual o grupal del desempeño.\nDe esta forma, se puede observar y comparar cómo varía la calificación de cada alumno en las diferentes evaluaciones.",
+    "text": "1 Introducción\nEl presente documento constituye mi reporte final, elaborado como culminación de las actividades requeridas, contando ya con el servicio social con las horas terminadas. Al encontrarme actualmente en el octavo semestre y teniendo los créditos completados de la carrera de Ingeniería en Computación en la Universidad Nacional Autónoma de México (UNAM), este proyecto representa una oportunidad invaluable para poner en práctica los conocimientos técnicos, analíticos y de desarrollo de software adquiridos a lo largo de mi formación universitaria.\nEn la actualidad, la capacidad de procesar, depurar y visualizar grandes volúmenes de datos se ha convertido en un pilar fundamental de la tecnología moderna. El ámbito académico no es la excepción; día a día se genera información vital sobre el rendimiento de los estudiantes a través de múltiples evaluaciones. Sin embargo, cuando estos registros se mantienen únicamente en hojas de cálculo planas o archivos separados, resulta complejo extraer conclusiones rápidas, identificar patrones de aprendizaje o detectar áreas de oportunidad a tiempo.\nBajo esta premisa, el objetivo central de este proyecto de servicio social fue diseñar y desarrollar una solución tecnológica integral enfocada en el análisis visual de datos académicos. Específicamente, se trabajó con los historiales de calificaciones del curso MACTI: Herramientas Computacionales Avanzadas. La meta principal trascendió el simple cálculo de promedios; se buscó construir un entorno web interactivo (Dashboard) que permitiera a los usuarios explorar la información de manera dinámica y comprender el rendimiento del grupo de forma inmediata a través de un semáforo visual de desempeño.\nPara llevar a cabo este desarrollo, se dejó de lado el software ofimático tradicional en favor de un ecosistema moderno y programático de ciencia de datos. El núcleo lógico del proyecto se construyó utilizando el lenguaje de programación Python, apoyándose en librerías de alto rendimiento para el tratamiento estructurado de la información, así como herramientas avanzadas para la creación de gráficas dinámicas explorables directamente desde el navegador web. Además, para garantizar que este trabajo fuera accesible, reproducible y fácil de navegar, toda la investigación se compiló mediante un sistema de publicación científica de código abierto y se desplegó automáticamente en internet.\nA lo largo de los siguientes capítulos de este reporte, se detallará paso a paso la metodología implementada. El documento guiará al lector desde el origen y la limpieza meticulosa de la información cruda, pasando por una disección de las tecnologías de software utilizadas para el análisis, hasta culminar con la presentación del tablero interactivo final. A modo de cierre, se planteará una propuesta de escalabilidad técnica, proyectando cómo este sistema, actualmente basado en archivos de texto plano, puede evolucionar mediante la integración de bases de datos relacionales y consultas estructuradas para lograr una automatización institucional completa.",
     "crumbs": [
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Dashboard de Rendimiento Académico</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introducción</span>"
     ]
   },
   {
     "objectID": "datos.html",
     "href": "datos.html",
-    "title": "2  Origen de los Datos",
+    "title": "3  Origen de los Datos",
     "section": "",
-    "text": "2.1 Preprocesamiento y Limpieza de la Información\nPara este análisis, se utilizaron los registros de calificaciones provenientes del curso MACTI: Herramientas Computacionales Avanzadas. Este conjunto de datos fue amablemente proporcionado por el Dr. Luis Miguel De la Cruz Salas, quien me estuvo apoyando y asesorando para la realización de este proyecto.\nLa información original fue recopilada mediante descargas de archivos en formato .csv, correspondientes a 8 evaluaciones distintas realizadas durante el curso (tales como Series de Taylor, Regresión Lineal, Problemas de Valor Inicial, entre otros).\nPara transformar estos archivos crudos en un conjunto de datos consolidado y listo para ser graficado con Plotly, se implementó un proceso de limpieza utilizando Pandas. A continuación, se detallan las transformaciones lógicas aplicadas:",
+    "text": "3.1 Preprocesamiento y Limpieza de la Información\nPara este análisis, se utilizaron los registros de calificaciones provenientes del curso MACTI: Herramientas Computacionales Avanzadas. Este conjunto de datos fue amablemente proporcionado por el Dr. Luis Miguel De la Cruz Salas, quien me estuvo apoyando y asesorando para la realización de este proyecto.\nLa información original fue recopilada mediante descargas de archivos en formato .csv, correspondientes a 8 evaluaciones distintas realizadas durante el curso (tales como Series de Taylor, Regresión Lineal, Problemas de Valor Inicial, entre otros).\nPara transformar estos archivos crudos en un conjunto de datos consolidado y listo para ser graficado con Plotly, se implementó un proceso de limpieza utilizando Pandas. A continuación, se detallan las transformaciones lógicas aplicadas:",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Origen de los Datos</span>"
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Origen de los Datos</span>"
     ]
   },
   {
     "objectID": "datos.html#preprocesamiento-y-limpieza-de-la-información",
     "href": "datos.html#preprocesamiento-y-limpieza-de-la-información",
-    "title": "2  Origen de los Datos",
+    "title": "3  Origen de los Datos",
     "section": "",
     "text": "Estandarización de texto: Todos los nombres y apellidos se convirtieron a letras mayúsculas. Esto garantizó la consistencia de los datos y evitó que el sistema tratara a un mismo alumno como dos personas distintas por errores de tipografía.\nCorrección de formatos: La columna de calificaciones fue forzada a un formato estrictamente numérico, manejando cualquier inconsistencia o texto accidental en las celdas.\nGestión de múltiples intentos: Para mantener la rigurosidad académica en el análisis, se estableció que, si un alumno registraba múltiples intentos en una misma evaluación, la calificación más baja debía registrarse como la entrada oficial. Esto se logró agrupando el historial de cada estudiante y extrayendo su puntaje mínimo por prueba.\nConsolidación de registros: Los 8 archivos .csv independientes se unieron en un único registro maestro (utilizando el nombre completo como llave). En los casos donde un estudiante no presentó alguna evaluación, el valor vacío se reemplazó automáticamente con una calificación de 0.\nCálculos finales: Se unificaron las columnas de nombre y apellido en una sola variable (“Nombre Completo”) y se calculó una nueva columna con el Promedio general de cada estudiante tomando en cuenta todos los exámenes.",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Origen de los Datos</span>"
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Origen de los Datos</span>"
     ]
   },
   {
     "objectID": "datos.html#clasificación-del-rendimiento",
     "href": "datos.html#clasificación-del-rendimiento",
-    "title": "2  Origen de los Datos",
-    "section": "2.2 Clasificación del Rendimiento",
-    "text": "2.2 Clasificación del Rendimiento\nUna vez estructurada la tabla principal, se estableció un semáforo visual para categorizar el desempeño de los estudiantes de manera rápida en las gráficas interactivas. Para ello, se definió la siguiente función en Python:",
+    "title": "3  Origen de los Datos",
+    "section": "3.2 Clasificación del Rendimiento",
+    "text": "3.2 Clasificación del Rendimiento\nUna vez estructurada la tabla principal, se estableció un semáforo visual para categorizar el desempeño de los estudiantes de manera rápida en las gráficas interactivas. Para ello, se definió la siguiente función en Python:",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Origen de los Datos</span>"
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Origen de los Datos</span>"
+    ]
+  },
+  {
+    "objectID": "dashbords.html",
+    "href": "dashbords.html",
+    "title": "2  Dashboard de Rendimiento Académico",
+    "section": "",
+    "text": "Análisis de Rendimiento AcadémicoPromedio General del GrupoRendimiento de Alumnos por EvaluaciónDistribución Estadística: Histogramas y Curva de Gauss\n\n\nLa visualización presentada corresponde a una gráfica de líneas paralelas. Este formato es ideal para observar la evolución de múltiples individuos a través de diversas etapas; en este caso, nos permite seguir visualmente la trayectoria académica de cada estudiante a lo largo de todas las evaluaciones del curso.\nCLASIFICACION VISUAL E INTERACTIVIDAD\nPara hacer la información intuitiva y fácil de leer, el primer paso fue categorizar a los estudiantes según su promedio final. Esta clasificación se definió mediante la siguiente función en Python, la cual asigna una etiqueta y un color representativo:\n\ndef clasificar_alumno(valor):\n    if valor &gt;= 7.0:\n        return 'Bueno', '#10b981'   # Verde: Desempeño alto\n    elif valor &gt;= 5.0:\n        return 'Regular', '#f59e0b' # Naranja: Desempeño medio\n    else:\n        return 'Malo', '#ef4444'    # Rojo: Desempeño bajo\n\n\n\n                                                \n\n\nCONSTRUCIÓN DE LA GRAFICA\nPara construir esta visualización, se procesó el conjunto de datos fila por fila (alumno por alumno) utilizando la librería plotly.graph_objects. Aunque el código completo gestiona múltiples detalles de diseño, los aspectos más importantes de su implementación se resumen en tres puntos clave:\n\nAgrupación inteligente de la leyenda: Dado que cada alumno es una línea independiente, mostrar el nombre de todos en la leyenda saturaría la pantalla. Mediante un control lógico (leyendas_agregadas), le indicamos al programa que agrupara todas las líneas bajo solo tres etiquetas maestras (“Bueno”, “Regular”, “Malo”), manteniendo el diseño limpio.\nSuavizado y estilo de trayectorias: A cada estudiante se le trazó una línea (mode='lines'), a la cual se le aplicó un suavizado visual utilizando el parámetro shape='spline'. Esto hace que los picos y caídas sean más fáciles de seguir con la vista.\nInformación emergente (Hover): Se configuró la herramienta hovertemplate para que, al pasar el cursor sobre cualquier punto de la gráfica, aparezca una tarjeta interactiva mostrando el Nombre Completo del estudiante, su Promedio, su Clasificación y la calificación exacta que obtuvo en ese examen en particular.\n\nOBSERVACIONES DEL RENDIMIENTO DEL GRUPO\nAl analizar el comportamiento de las líneas y sus fluctuaciones a lo largo del tablero, podemos hacer las siguientes suposiciones sobre el desempeño general del grupo:\n\nProblemas de constancia y desmotivación: Al observar detenidamente a los alumnos clasificados con bajo rendimiento (líneas rojas), es evidente que su promedio no es el resultado de obtener calificaciones reprobatorias constantes (como cincos o cuatros). En realidad, la caída de sus promedios se debe a una acumulación masiva de ceros. Esto sugiere un fuerte problema de constancia: es muy probable que los estudiantes que fallaron o no entregaron las primeras evaluaciones se hayan desmotivado, llevándolos a abandonar el esfuerzo en la mayor parte de las pruebas restantes.\nEl impacto crítico del “PVI_Examen”: Al observar la gráfica en conjunto, destaca un punto de quiebre muy pronunciado. En la columna correspondiente al PVI_Examen (Problemas de Valor Inicial), una inmensa cantidad de trayectorias, sin importar si son rojas, naranjas o verdes, caen drásticamente hacia el cero. Esta caída colectiva indica que una gran proporción del grupo simplemente no realizó esa prueba. Al registrarse como ceros, esta ausencia masiva tuvo un impacto muy fuerte, modificando y reduciendo las calificaciones finales de una gran parte de los alumnos.\n\n\n\nEsta visualización consiste en un gráfico de barras horizontales que ordena a todos los estudiantes de acuerdo con su promedio final, estructurándolos de mayor a menor.\nPara mantener la consistencia visual del reporte, se aplicó la misma regla de colores definida anteriormente (verde para buen desempeño, naranja para regular y rojo para deficiente).\nLa principal ventaja de este formato es su lectura directa: permite identificar de un solo vistazo el ranking completo de la clase. De esta manera, tanto los alumnos sobresalientes en la parte superior como aquellos que se encuentran en riesgo académico en la parte inferior, resaltan inmediatamente sin necesidad de leer cifras exactas.\n\n\n                                                \n\n\n\n\nEsta es una gráfica polar que muestra el rendimiento de los alumnos en distintas evaluaciones. Cada línea representa a un estudiante y su calificación sobre una escala de 0 a 10.\nEl gráfico incluye una leyenda interactiva que permite filtrar qué alumnos visualizar, facilitando el análisis individual o grupal del desempeño.\nDe esta forma, se puede observar y comparar cómo varía la calificación de cada alumno en las diferentes evaluaciones.\n\n\n                                                \n\n\n\n\nPara complementar el seguimiento individual, se desarrolló una vista estadística del grupo utilizando Histogramas superpuestos con una Campana de Gauss (Curva de Distribución Normal).\nEsta gráfica permite visualizar rápidamente cómo se concentran las calificaciones en cada evaluación. Las barras (coloreadas bajo la misma regla de desempeño: Bueno, Regular, Malo) muestran la cantidad real de alumnos que obtuvieron una nota específica, mientras que la línea negra representa la curva teórica ideal; es decir, cómo se vería el grupo si su rendimiento fuera perfectamente estándar y uniforme.\nGracias al menú desplegable (dropdown) integrado en la parte superior, el usuario puede navegar fluidamente entre el Promedio General y cada uno de los exámenes individuales sin necesidad de recargar la página o visualizar múltiples gráficas a la vez.\nANÁLISIS DE RESULTADOS Y CASOS DESTACADOS\nAl explorar las distintas evaluaciones a través del menú, la gráfica revela patrones de comportamiento muy particulares que se alejan de una distribución normal:\n\nÉxito generalizado (Series de Taylor): Esta evaluación presenta el escenario más positivo del curso. Se observa una concentración masiva en la calificación perfecta (13 alumnos con 10.0), con un índice muy bajo de ceros (solo 4). Esto indica que el tema fue ampliamente comprendido o que las condiciones de la evaluación favorecieron el éxito del grupo.\nAusentismo o rezago crítico (Problemas de Valor Inicial - PVI): Al seleccionar esta prueba, la gráfica se invierte drásticamente, mostrando una acumulación atípica y preocupante de ceros. La curva de Gauss se aplana, demostrando que la gran mayoría del grupo no entregó o falló totalmente en esta etapa.\nPolarización extrema: En evaluaciones específicas, el grupo se divide en dos extremos opuestos, dejando el centro (las calificaciones regulares de 5 a 7) prácticamente vacío. Un ejemplo claro es donde observamos un empate casi perfecto entre el fracaso y la excelencia: 9 alumnos con cero absoluto frente a 10 alumnos con calificación perfecta.\n\nConclusión del comportamiento grupal: Estadísticamente, el grupo no tiene un comportamiento “normal” (la campana teórica rara vez encaja con las barras reales). El rendimiento es fuertemente bimodal o polarizado: los estudiantes tienden a comprender los temas a la perfección y obtener un 10.0, o se desmotivan/ausentan y obtienen un 0.0. Hay muy pocos puntos medios. Este fenómeno subraya la importancia de identificar a tiempo a los estudiantes que comienzan a acumular ceros, ya que es el factor principal que destruye el promedio general.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Dashboard de Rendimiento Académico</span>"
+    ]
+  },
+  {
+    "objectID": "numpy.html",
+    "href": "numpy.html",
+    "title": "9  ¿Qué es NumPy?",
+    "section": "",
+    "text": "9.1 ¿Por qué utilizar NumPy en este proyecto?\nNumPy (Numerical Python) es la biblioteca fundamental para la computación científica en Python. Proporciona soporte para crear arreglos y matrices multidimensionales de gran tamaño, junto con una extensa colección de funciones matemáticas de alto nivel para operar con estas estructuras de manera extremadamente eficiente.\nA diferencia de las listas tradicionales de Python, los arreglos de NumPy se almacenan en ubicaciones continuas de memoria y están optimizados con código escrito en C. Esto permite realizar cálculos numéricos complejos en fracciones de segundo.\nDesarrollo y más información: Fue creado originalmente por el científico de datos Travis Oliphant en el año 2006 (unificando paquetes matemáticos anteriores como Numeric y Numarray). Hoy en día, es un proyecto de código abierto respaldado por una enorme comunidad global e instituciones de investigación. * Puedes consultar la documentación oficial, guías y el código fuente en su sitio web: https://numpy.org/\nEn el contexto de este reporte, NumPy funcionó como el motor matemático silencioso detrás de nuestras visualizaciones. Aunque herramientas como Pandas (para limpiar la información) y Plotly (para graficarla) son las que interactúan directamente con el usuario, ambas están construidas sobre la arquitectura de arreglos de NumPy para procesar la información de forma rápida y sin consumir demasiada memoria.",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>¿Qué es NumPy?</span>"
+    ]
+  },
+  {
+    "objectID": "numpy.html#ejemplos-de-uso-durante-el-trabajo",
+    "href": "numpy.html#ejemplos-de-uso-durante-el-trabajo",
+    "title": "9  ¿Qué es NumPy?",
+    "section": "9.2 Ejemplos de uso durante el trabajo",
+    "text": "9.2 Ejemplos de uso durante el trabajo\nDurante el desarrollo y la maquetación de la visualización web interactiva que estás viendo (generada con Quarto), NumPy fue una pieza clave para la etapa de pruebas. A continuación se muestran 3 implementaciones prácticas que realizamos en el código:\n\n9.2.1 1. Generación de datos aleatorios para pruebas\nAntes de conectar los datos reales de los alumnos, utilizamos el submódulo random de NumPy para generar secuencias de números enteros aleatorios. Esto nos permitió simular calificaciones y volumen de estudiantes para diseñar la gráfica interactiva de Plotly sin depender de la base de datos final.\n\nimport numpy as np\n\n# Simular la cantidad de estudiantes evaluados en 5 semestres (valores aleatorios entre 50 y 150)\nestudiantes_simulados = np.random.randint(50, 150, size=5)\nprint(\"Estudiantes evaluados simulados:\", estudiantes_simulados)\n\nEstudiantes evaluados simulados: [119 107 126  65 141]\n\n\n\n\n9.2.2 2. Control de reproducibilidad (Uso de Semillas)\nAl trabajar con datos aleatorios en la web, es vital que los resultados no cambien caóticamente cada vez que un lector recarga la página de este reporte. Para solucionar esto, utilizamos NumPy para fijar una “semilla” matemática. Esto garantiza que la gráfica de demostración sea exactamente la misma para todos los usuarios.",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>¿Qué es NumPy?</span>"
+    ]
+  },
+  {
+    "objectID": "pandas.html",
+    "href": "pandas.html",
+    "title": "8  ¿Qué es Pandas?",
+    "section": "",
+    "text": "8.1 ¿Por qué utilizar Pandas en este proyecto?\nPandas es una biblioteca de código abierto para Python que se ha convertido en el estándar de la industria para la manipulación y el análisis de datos. Introduce estructuras de datos bidimensionales muy flexibles llamadas DataFrames (similares a una hoja de cálculo de Excel o una tabla de SQL), que permiten manejar grandes volúmenes de información de manera intuitiva.\nCon Pandas, tareas complejas como la limpieza de datos inconsistentes, la unión de múltiples bases de datos y la agregación de métricas se pueden realizar con pocas líneas de código.\nDesarrollo y más información: Fue desarrollada inicialmente por el desarrollador de software y analista cuantitativo Wes McKinney en el año 2008, buscando una herramienta de alto rendimiento para el análisis financiero. * Puedes explorar la documentación completa y guías de usuario en su sitio oficial: https://pandas.pydata.org/\nPara este reporte, los datos originales de las calificaciones provenían de 8 archivos .csv separados, los cuales contenían registros de múltiples intentos, nombres en distintos formatos y posibles celdas vacías.\nPandas fue la herramienta fundamental para el preprocesamiento y limpieza. Nos permitió unificar todos estos archivos crudos en un único conjunto de datos estructurado, íntegro y listo para ser transformado en la visualización interactiva final.",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>¿Qué es Pandas?</span>"
+    ]
+  },
+  {
+    "objectID": "pandas.html#ejemplos-de-uso-durante-el-trabajo",
+    "href": "pandas.html#ejemplos-de-uso-durante-el-trabajo",
+    "title": "8  ¿Qué es Pandas?",
+    "section": "8.2 Ejemplos de uso durante el trabajo",
+    "text": "8.2 Ejemplos de uso durante el trabajo\nA continuación, se destacan tres procesos clave realizados con Pandas durante el desarrollo de este análisis:\n\n8.2.1 1. Lectura, estandarización y coerción de datos\nEl primer paso fue importar los archivos al entorno de trabajo. Utilizando Pandas, no solo leímos los archivos, sino que estandarizamos el formato de texto a mayúsculas para evitar duplicados por errores de escritura, y forzamos la conversión de las calificaciones a valores numéricos (manejando automáticamente cualquier error de captura).\n\nimport pandas as pd\n\n# Lectura del archivo CSV\ndf = pd.read_csv('ruta_al_archivo.csv')\n\n# Conversión forzada a valores numéricos (los errores se convierten en NaN)\ndf['Calificación/10.00'] = pd.to_numeric(df['Calificación/10.00'], errors='coerce')\n\n# Estandarización de nombres a mayúsculas\ndf['Nombre'] = df['Nombre'].str.upper()\ndf['Apellido(s)'] = df['Apellido(s)'].str.upper()\n\n\n\n8.2.2 2. Agrupación y extracción de calificaciones\nPuesto que los estudiantes podían tener múltiples intentos en una misma evaluación, era necesario aplicar una regla de negocio: conservar únicamente la calificación más baja. Mediante la función groupby de Pandas, agrupamos el historial de cada alumno y aplicamos la función .min() para obtener el resultado definitivo.\n\n# Agrupar por estudiante y obtener la calificación mínima de sus intentos\ndf_minima = df.groupby(['Apellido(s)', 'Nombre'])['Calificación/10.00'].min().reset_index()\n\n# Renombrar la columna con el nombre específico de la evaluación\ndf_minima = df_minima.rename(columns={'Calificación/10.00': 'Nombre_del_Test'})\n\n\n\n8.2.3 3. Fusión de DataFrames y manejo de valores nulos\nEl paso final consistió en unir los 8 tableros procesados en una sola tabla maestra. Utilizamos una fusión tipo outer (para no perder a los alumnos que faltaron a alguna prueba). Finalmente, Pandas nos permitió rellenar los datos faltantes con ceros y calcular el promedio final de manera vectorial.\n\nfrom functools import reduce\n\n# Fusionar todos los DataFrames usando el Nombre y Apellido como llave\ndf_final = reduce(lambda left, right: pd.merge(left, right, on=['Apellido(s)', 'Nombre'], how='outer'), dataframes_procesados)\n\n# Rellenar los campos vacíos (exámenes no presentados) con 0\ndf_final = df_final.fillna(0)\n\n# Calcular el promedio por fila (axis=1) para todas las pruebas\ndf_final['Promedio'] = df_final[categorias_tests].mean(axis=1)",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>¿Qué es Pandas?</span>"
+    ]
+  },
+  {
+    "objectID": "github.html",
+    "href": "github.html",
+    "title": "10  Control de Versiones y Alojamiento: Git y GitHub",
+    "section": "",
+    "text": "10.1 GitHub Pages: Llevando el análisis a la web\nPara comprender cómo este análisis de datos pasó de ser código local a una página web pública e interactiva, es necesario hablar del control de versiones y el alojamiento en la nube:\nGitHub Pages es un servicio de alojamiento web integrado directamente en los repositorios de GitHub. Está diseñado exclusivamente para servir sitios web estáticos; es decir, páginas construidas únicamente con archivos pre-procesados de HTML, CSS y JavaScript.\nEn un entorno web tradicional, a menudo se requiere un servidor activo ejecutando lenguajes complejos en segundo plano (como un servidor de Python) y consultando bases de datos en tiempo real cada vez que un usuario entra a la página. GitHub Pages elimina toda esa complejidad y ofrece una infraestructura ligera, extremadamente rápida y segura, ya que solo entrega al navegador del lector los archivos finales ya procesados.\nPara proyectos de ciencia de datos, documentación técnica y reportes académicos, GitHub Pages se ha convertido en una herramienta invaluable. Permite a los analistas, ingenieros e investigadores publicar sus resultados y hallazgos directamente desde su repositorio de código, sin tener que configurar, gestionar ni pagar por el mantenimiento de servidores web tradicionales.",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Control de Versiones y Alojamiento: Git y GitHub</span>"
+    ]
+  },
+  {
+    "objectID": "github.html#el-flujo-de-publicación-de-este-reporte",
+    "href": "github.html#el-flujo-de-publicación-de-este-reporte",
+    "title": "10  Control de Versiones y Alojamiento: Git y GitHub",
+    "section": "10.2 El flujo de publicación de este reporte",
+    "text": "10.2 El flujo de publicación de este reporte\nLa visualización interactiva que estás consultando ahora mismo existe gracias a la combinación de todas las tecnologías expuestas anteriormente. El ciclo de vida de este documento funciona de la siguiente manera:\n\nDesarrollo (Local): Todo comienza en las libretas de Jupyter, donde se utiliza Python, Pandas y Plotly para procesar la información y generar las gráficas del curso MACTI.\nRenderizado Estático (Quarto): Aquí es donde ocurre la gran transición. Quarto toma esas libretas de Jupyter y ejecuta todo el código por última vez. Luego, “traduce” los resultados numéricos, los textos y las gráficas interactivas en un paquete de archivos puramente web (HTML estático). Toda esta información lista para la web se guarda de manera automática en la carpeta docs/ que configuramos en nuestro archivo _quarto.yml.\nSincronización (Git/GitHub): Este nuevo paquete de archivos estáticos se consolida mediante Git y se “empuja” (push) al repositorio principal alojado en GitHub.\nDespliegue Automático (GitHub Pages): GitHub Pages está configurado específicamente para leer el contenido de la carpeta docs/. En el momento en que detecta que Quarto generó una nueva versión del HTML, la plataforma toma esos archivos y actualiza la página en vivo de manera automática.\n\nEl resultado es un reporte analítico robusto que vive en internet. Las gráficas interactivas de Plotly conservan toda su funcionalidad táctil y visual, pero el servidor no está ejecutando Python en tiempo real; simplemente está mostrando el resultado final perfecto gracias a la eficiencia de Quarto y GitHub Pages.",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Control de Versiones y Alojamiento: Git y GitHub</span>"
+    ]
+  },
+  {
+    "objectID": "github.html#guía-de-publicación-en-github-pages",
+    "href": "github.html#guía-de-publicación-en-github-pages",
+    "title": "10  Control de Versiones y Alojamiento: Git y GitHub",
+    "section": "10.3 Guía de publicación en GitHub Pages",
+    "text": "10.3 Guía de publicación en GitHub Pages\nPara publicar un reporte de Quarto en GitHub Pages como se hizo en este proyecto, es necesario asegurarse de que el archivo principal se llame obligatoriamente index.ipynb (o index.qmd). Este archivo funciona como la portada del libro o la página de inicio del sitio.\nAdemás, en el archivo _quarto.yml, indicamos que todo el sitio renderizado se guarde en la carpeta docs (usando output-dir: docs). Una vez que el código se ha subido (pusheado) al repositorio en GitHub, seguimos estos pasos:\n\n10.3.1 Paso 1: Acceder a la configuración\nDentro del repositorio del proyecto en GitHub, dirígete a la pestaña superior y haz clic en la opción Settings (Configuración).\n(Espacio para captura de pantalla de la pestaña Settings) \n\n\n10.3.2 Paso 2: Menú de Pages\nEn el menú lateral izquierdo, desplázate hacia abajo hasta encontrar la sección llamada Pages y haz clic en ella.\n\n\n10.3.3 Paso 3: Configurar la fuente (Source)\nEn la sección Build and deployment, asegúrate de que el menú desplegable debajo de Source esté configurado en la opción Deploy from a branch (Desplegar desde una rama).\n\n\n10.3.4 Paso 4: Seleccionar la carpeta correcta\nJusto debajo, en la sección Branch, selecciona la rama principal de tu proyecto (usualmente main o master). Inmediatamente a la derecha, cambia el selector de carpeta de / (root) a /docs. Luego, presiona el botón Save (Guardar).\n\n\n10.3.5 Paso 5: Esperar el despliegue\nTras guardar, GitHub comenzará a construir el sitio. Después de un par de minutos, si recargas la página, aparecerá un mensaje en la parte superior indicando que tu sitio está activo, proporcionando el enlace público (URL) para acceder a él.\n(Espacio para captura de pantalla del enlace de la página publicada)",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Control de Versiones y Alojamiento: Git y GitHub</span>"
+    ]
+  },
+  {
+    "objectID": "github.html#video-de-referencia",
+    "href": "github.html#video-de-referencia",
+    "title": "10  Control de Versiones y Alojamiento: Git y GitHub",
+    "section": "10.4 Video de referencia",
+    "text": "10.4 Video de referencia\nA continuación se muestra el video de YouTube que sirvió como guía principal para realizar este proceso de configuración y despliegue:",
+    "crumbs": [
+      "Tecnologías",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Control de Versiones y Alojamiento: Git y GitHub</span>"
+    ]
+  },
+  {
+    "objectID": "dashbords.html#promedio-general-del-grupo",
+    "href": "dashbords.html#promedio-general-del-grupo",
+    "title": "2  Dashboard de Rendimiento Académico",
+    "section": "2.1 Promedio General del Grupo",
+    "text": "2.1 Promedio General del Grupo\nEsta visualización consiste en un gráfico de barras horizontales que ordena a todos los estudiantes de acuerdo con su promedio final, estructurándolos de mayor a menor.\nPara mantener la consistencia visual del reporte, se aplicó la misma regla de colores definida anteriormente (verde para buen desempeño, naranja para regular y rojo para deficiente).\nLa principal ventaja de este formato es su lectura directa: permite identificar de un solo vistazo el ranking completo de la clase. De esta manera, tanto los alumnos sobresalientes en la parte superior como aquellos que se encuentran en riesgo académico en la parte inferior, resaltan inmediatamente sin necesidad de leer cifras exactas.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Dashboard de Rendimiento Académico</span>"
     ]
   }
 ]
